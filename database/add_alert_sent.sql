@@ -1,0 +1,4 @@
+USE eventhub_mvp;
+
+ALTER TABLE events
+  ADD COLUMN IF NOT EXISTS alert_sent TINYINT(1) NOT NULL DEFAULT 0;

@@ -1,0 +1,11 @@
+/vendor/
+/composer.phar
+/pdf/samples/*
+!/pdf/samples/.gitkeep
+/_video_frames/
+/index.before-prof-html.html
+/[{]config,events,api,pdf,mail/
+*.log
+.env
+.DS_Store
+Thumbs.db
